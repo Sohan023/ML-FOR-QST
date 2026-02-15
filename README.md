@@ -22,24 +22,26 @@ This project explores machine learning approaches for:
 
 ## Repository Structure
 
-ML-FOR-QST/
-│
-├── notebooks/
-│ ├── Assignment1.ipynb
-│ ├── Assignment3.ipynb
-│ ├── Assignment4.ipynb
-│ └── Assignment5.ipynb
-│
-├── models/
-│ ├── model_track2_2qubits.pkl
-│ └── channel_classifier.joblib
-│
-├── results/
-│ └── scalability_results.csv
-│
-├── data/
-├── src/
-└── assignment2_repo_link.txt
+## Repository Structure
+
+**ML-FOR-QST**
+
+- **notebooks/**
+  - Assignment1.ipynb
+  - Assignment3.ipynb
+  - Assignment4.ipynb
+  - Assignment5.ipynb
+
+- **models/**
+  - model_track2_2qubits.pkl
+  - channel_classifier.joblib
+
+- **results/**
+  - scalability_results.csv
+
+- **data/**
+- **src/**
+- assignment2_repo_link.txt
 
 
 ## Assignments Summary

@@ -40,7 +40,7 @@ ML-FOR-QST/
 ├── data/
 ├── src/
 └── assignment2_repo_link.txt
----
+
 
 ## Assignments Summary
 
